@@ -1,3 +1,5 @@
+> Moved to [piggygang/applications](https://github.com/piggygang/applications) → [`apps/dressme`](https://github.com/piggygang/applications/tree/main/apps/dressme)
+
 # PiggyGang DressMe
 
 A dress-up web app where holders customize their collectible with layered traits and download the result. Scoped to three collections: Piggy SOL Gang, Piggy Girl Gang, and Piggy Gang.
